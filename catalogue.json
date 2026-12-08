@@ -586,8 +586,8 @@
  {
   "id": "service-basil",
   "kind": "service",
-  "version": "4e5ffecc1481",
-  "size": 77788,
+  "version": "51d6e657f6ab",
+  "size": 78035,
   "files": [
    "basil-robertson-1894.json"
   ]
@@ -595,8 +595,8 @@
  {
   "id": "service-presanctified",
   "kind": "service",
-  "version": "8e1a9198f5f5",
-  "size": 86653,
+  "version": "ab7b34770eaf",
+  "size": 86926,
   "files": [
    "presanctified-robertson-1894.json"
   ]
@@ -604,8 +604,8 @@
  {
   "id": "service-hesperinos",
   "kind": "service",
-  "version": "30caa8154b33",
-  "size": 138338,
+  "version": "83fbf9c0c4b8",
+  "size": 138494,
   "files": [
    "hesperinos-robertson-1894.json"
   ]
@@ -613,8 +613,8 @@
  {
   "id": "service-orthros",
   "kind": "service",
-  "version": "340962b65b8e",
-  "size": 201821,
+  "version": "4cdb7a653441",
+  "size": 201990,
   "files": [
    "orthros-robertson-1894.json"
   ]
@@ -622,8 +622,8 @@
  {
   "id": "service-vigil",
   "kind": "service",
-  "version": "713abca22b07",
-  "size": 115656,
+  "version": "b6cc342a4645",
+  "size": 115734,
   "files": [
    "matins-hapgood-1906.json",
    "vespers-hapgood-1906.json"
@@ -657,8 +657,8 @@
  {
   "id": "service-needs",
   "kind": "service",
-  "version": "5722ee56e7fe",
-  "size": 429765,
+  "version": "ad03f98deff0",
+  "size": 429908,
   "files": [
    "abbot-appointment-shann-1894.json",
    "archdeacon-appointment-shann-1894.json",
