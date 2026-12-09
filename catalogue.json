@@ -3,6 +3,7 @@
   "id": "bible-brenton",
   "kind": "bible",
   "version": "805197cf0e61",
+  "sha256": "b52129223cdf828256bc24916a314571fae4fbbf73984eb246317663d90a000a",
   "size": 3977532,
   "files": [
    "1CH.json",
@@ -64,6 +65,7 @@
   "id": "bible-grcbrent",
   "kind": "bible",
   "version": "eade17888792",
+  "sha256": "96e63a6ef70bf5562c6c8ccae2061d462d91d989162ded378e7d5ef9984a3237",
   "size": 7005682,
   "files": [
    "1CH.json",
@@ -125,6 +127,7 @@
   "id": "bible-srp",
   "kind": "bible",
   "version": "0ff72e4bef5f",
+  "sha256": "7cf9a3fbe39a91861dfc917319ffa773b628899260a29083d163219868c7d0d9",
   "size": 5706221,
   "files": [
    "1CH.json",
@@ -199,6 +202,7 @@
   "id": "bible-rus",
   "kind": "bible",
   "version": "406aec54de8e",
+  "sha256": "1e413ca42cb2325bcfbb89af8916dfb68d3acd91691e164e7d25329fe4e32349",
   "size": 6145437,
   "files": [
    "1CH.json",
@@ -273,6 +277,7 @@
   "id": "bible-ara",
   "kind": "bible",
   "version": "95d6c65848d1",
+  "sha256": "653e99943b9eca01741b3b36bbaf8a81a7fc639daa4358cd7f4572be7088e221",
   "size": 7524795,
   "files": [
    "1CH.json",
@@ -347,6 +352,7 @@
   "id": "bible-ron",
   "kind": "bible",
   "version": "44c2debf9b59",
+  "sha256": "7b896424eb2ea3edc1c024c90bb4149fba80fbdc7921a3bf7eda672adff69875",
   "size": 1033958,
   "files": [
    "1CO.json",
@@ -382,6 +388,7 @@
   "id": "bible-ron1914",
   "kind": "bible",
   "version": "28d8c6e66c28",
+  "sha256": "de7769e68e0459d576fa5f396e1b339d445d7cdbcb1d42db036b0979270658a7",
   "size": 4942803,
   "files": [
    "1CH.json",
@@ -469,8 +476,9 @@
  {
   "id": "fathers-chrysostom",
   "kind": "fathers",
-  "version": "9f5e7a29677a",
-  "size": 11987966,
+  "version": "d814eaccbbca",
+  "sha256": "5842c5db64e3c8ff547d61ae254632828dddd3cab47e6af553279c22d3c044e4",
+  "size": 11989314,
   "files": [
    "1CO.json",
    "1TH.json",
@@ -494,8 +502,9 @@
  {
   "id": "fathers-cyril",
   "kind": "fathers",
-  "version": "d5a178830409",
-  "size": 1399463,
+  "version": "741d3f6a78f8",
+  "sha256": "fd5fe457a7d4cddcedea38bd361a6510a1de0c9e54830360443ef7c729d2d280",
+  "size": 1399456,
   "files": [
    "LUK.json"
   ]
@@ -504,6 +513,7 @@
   "id": "fathers-basil",
   "kind": "fathers",
   "version": "2fe7246debf3",
+  "sha256": "5990853dd976bbe959b11b7f1ab85116ca4437bea7c034b1d2cc4984a06ec5e5",
   "size": 241032,
   "files": [
    "GEN.json"
@@ -513,6 +523,7 @@
   "id": "fathers-catena",
   "kind": "fathers",
   "version": "28368ea001b0",
+  "sha256": "cced3e5ae8eeae268cdc918ca72fef6af01c8afc62ed5084e22c57fdf7fb30ba",
   "size": 2324142,
   "files": [
    "MAT.json",
@@ -523,6 +534,7 @@
   "id": "fathers-gregory",
   "kind": "fathers",
   "version": "8063bd3b4ee8",
+  "sha256": "2548af508837a296d6d95243fccca54f15f32624fd645848c38162676be93c32",
   "size": 4389392,
   "files": [
    "JOB.json"
@@ -532,6 +544,7 @@
   "id": "fathers-cyril-john",
   "kind": "fathers",
   "version": "d61078940149",
+  "sha256": "1058f8405f8dd6c761671e1d984f06c2dc3f2447ae60f5c75188f94f628e37ba",
   "size": 2768493,
   "files": [
    "JHN.json"
@@ -541,6 +554,7 @@
   "id": "fathers-gregory-thaumaturgus",
   "kind": "fathers",
   "version": "fb542bcc54ad",
+  "sha256": "c202f38f77c3d1038e7157dec64567363db09fc1f4961f6f4c0f4da936f5cd9b",
   "size": 43664,
   "files": [
    "ECC.json"
@@ -550,6 +564,7 @@
   "id": "fathers-hippolytus",
   "kind": "fathers",
   "version": "3b72f3056839",
+  "sha256": "de8607071c63a8a690a2ac5781b3ba03bda2daeeb2a95e5b787d6e9a21ba1af2",
   "size": 119847,
   "files": [
    "DAN.json",
@@ -562,8 +577,9 @@
  {
   "id": "councils",
   "kind": "councils",
-  "version": "06ff338a726f",
-  "size": 573806,
+  "version": "53aa9b9e6e12",
+  "sha256": "050c8d92f1e6e0b19762f12da761660c06c54f99d9793a4a181a0154d35077f9",
+  "size": 573805,
   "files": [
    "councils.json",
    "fathers-canons.json",
@@ -573,8 +589,9 @@
  {
   "id": "history-historians",
   "kind": "history",
-  "version": "dd1206ae0c59",
-  "size": 3450460,
+  "version": "1089a053f449",
+  "sha256": "bca88353bf18a8c1cb042b678ccab6e45b8cb00b2d3b7d770c0d496f97b222e9",
+  "size": 3450479,
   "files": [
    "eusebius.json",
    "evagrius.json",
@@ -586,8 +603,9 @@
  {
   "id": "service-basil",
   "kind": "service",
-  "version": "51d6e657f6ab",
-  "size": 78035,
+  "version": "14c564df7501",
+  "sha256": "9b4005e500adb84dbb6903b4aec2c559ea2d868368d97abf5a4c153342f9c18c",
+  "size": 78531,
   "files": [
    "basil-robertson-1894.json"
   ]
@@ -595,8 +613,9 @@
  {
   "id": "service-presanctified",
   "kind": "service",
-  "version": "ab7b34770eaf",
-  "size": 86926,
+  "version": "0e28d41df079",
+  "sha256": "d4fd4a94be36f2aaa15092ca0ca51f7d06c403efc61fa3b4882c07e23415bd1a",
+  "size": 88748,
   "files": [
    "presanctified-robertson-1894.json"
   ]
@@ -604,8 +623,9 @@
  {
   "id": "service-hesperinos",
   "kind": "service",
-  "version": "83fbf9c0c4b8",
-  "size": 138494,
+  "version": "fde577c795d4",
+  "sha256": "c44e2745e94e4a7a787ff43d138ae62e1d0a37543ebec03c9170f323a5893997",
+  "size": 140563,
   "files": [
    "hesperinos-robertson-1894.json"
   ]
@@ -613,8 +633,9 @@
  {
   "id": "service-orthros",
   "kind": "service",
-  "version": "4cdb7a653441",
-  "size": 201990,
+  "version": "b37adc2ce70d",
+  "sha256": "ecbbae2e522e50f39a3da2599ea31bbc3bce885f1ec4b25755b2b461a8a44aeb",
+  "size": 207568,
   "files": [
    "orthros-robertson-1894.json"
   ]
@@ -622,8 +643,9 @@
  {
   "id": "service-vigil",
   "kind": "service",
-  "version": "b6cc342a4645",
-  "size": 115734,
+  "version": "94d5859d1cb5",
+  "sha256": "36d5d61d8aa77c2caa736bbd6493b141dcc46c1feca31a954fe6840b2b9a9544",
+  "size": 118849,
   "files": [
    "matins-hapgood-1906.json",
    "vespers-hapgood-1906.json"
@@ -632,8 +654,9 @@
  {
   "id": "service-hours",
   "kind": "service",
-  "version": "d34b8e72fe29",
-  "size": 79140,
+  "version": "1dd806167bfb",
+  "sha256": "f4eb43757db335c82eb5e505382f68620fa4b689301cb34cc20fe255cc583b89",
+  "size": 79946,
   "files": [
    "first-hour-hapgood-1906.json",
    "ninth-hour-hapgood-1906.json",
@@ -645,8 +668,9 @@
  {
   "id": "service-hapgood-more",
   "kind": "service",
-  "version": "f6633d41d478",
-  "size": 125395,
+  "version": "3e55ecbab5eb",
+  "sha256": "a08e63a76117327bdce442e2259ddfb78f74293c933b878295cf9f537ed9cfea",
+  "size": 127043,
   "files": [
    "communion-prayers-hapgood-1906.json",
    "great-compline-hapgood-1906.json",
@@ -655,10 +679,28 @@
   ]
  },
  {
+  "id": "service-hapgood-feasts",
+  "kind": "service",
+  "version": "a78d855f132a",
+  "sha256": "94cf0d107818f82a4a809f4dfc908c85adcae5d78e926dd11693398d9726aac4",
+  "size": 141873,
+  "files": [
+   "elevation-cross-hapgood-1906.json",
+   "entrance-theotokos-hapgood-1906.json",
+   "epiphany-hapgood-1906.json",
+   "great-blessing-waters-hapgood-1906.json",
+   "moleben-hapgood-1906.json",
+   "nativity-christ-hapgood-1906.json",
+   "nativity-theotokos-hapgood-1906.json",
+   "panikhida-hapgood-1906.json"
+  ]
+ },
+ {
   "id": "service-needs",
   "kind": "service",
-  "version": "ad03f98deff0",
-  "size": 429908,
+  "version": "1e6971c21ac6",
+  "sha256": "dc2b22a51fe6414701eb1e1923d8782df4b3d1eae98d22514869953baa1547f8",
+  "size": 432615,
   "files": [
    "abbot-appointment-shann-1894.json",
    "archdeacon-appointment-shann-1894.json",
@@ -697,6 +739,7 @@
   "id": "service-menaion",
   "kind": "service",
   "version": "de266bc13ba6",
+  "sha256": "e07f83a789280cec77f81b7ad6b87a0f0c62c26c3add5abb7f204b5497478306",
   "size": 693768,
   "files": [
    "menaion-angels-orloff-1899.json",
@@ -732,6 +775,7 @@
   "id": "writings-apostolic-fathers",
   "kind": "writings",
   "version": "46aa57676b0b",
+  "sha256": "c38ffc0fdcac4aee3757a06fba011aa7dfca4d0ccd6ecad8890b84dbb151b8b6",
   "size": 223797,
   "files": [
    "clement-corinthians.json",
@@ -752,6 +796,7 @@
   "id": "writings-irenaeus-justin",
   "kind": "writings",
   "version": "6cee86126ca3",
+  "sha256": "c3fd8372dbd2c9aba2179942e41c23bce5ce20765763d4d83990e3490ca89c88",
   "size": 1486037,
   "files": [
    "irenaeus-against-heresies.json",
@@ -761,9 +806,20 @@
   ]
  },
  {
+  "id": "writings-theophilus",
+  "kind": "writings",
+  "version": "ab9f6171add5",
+  "sha256": "276706fcfa4383073e3e6e59b056ddacbf7e9f2290d13692e21f080104b6bf6a",
+  "size": 158566,
+  "files": [
+   "theophilus-autolycus.json"
+  ]
+ },
+ {
   "id": "writings-athanasius",
   "kind": "writings",
   "version": "c804e2a95bcd",
+  "sha256": "8e2cca0e608cbaf4e298ee2b9789082d8bcae06c074217348c38f1391d964e3b",
   "size": 1246401,
   "files": [
    "athanasius-against-arians.json",
@@ -777,6 +833,7 @@
   "id": "writings-cyril-jerusalem",
   "kind": "writings",
   "version": "18dda3da9591",
+  "sha256": "6737f29cec35fc7e576010f476814cea582a3b68313ea353a499bc169e78f8ce",
   "size": 583501,
   "files": [
    "cyril-catechetical-lectures.json"
@@ -786,6 +843,7 @@
   "id": "writings-basil",
   "kind": "writings",
   "version": "e24c821af225",
+  "sha256": "ce1587683b29b3d46bfe47e38615106b230f53356d7230e3b7190bd084ec47bc",
   "size": 1116921,
   "files": [
    "basil-holy-spirit.json",
@@ -796,6 +854,7 @@
   "id": "writings-gregory-theologian",
   "kind": "writings",
   "version": "6cee43ee96f6",
+  "sha256": "8a1af87e2c60c0973214315710a9c75df7b4f72ac73c465098b55c4dff7101d2",
   "size": 1208527,
   "files": [
    "gregory-theologian-letters.json",
@@ -806,6 +865,7 @@
   "id": "writings-gregory-nyssa",
   "kind": "writings",
   "version": "904150d197cd",
+  "sha256": "d6c40a4de0225be7662e29e43e3759b8be5c9295afdb3dae3ac18f71591ac7ef",
   "size": 776832,
   "files": [
    "gregory-nyssa-baptism-of-christ.json",
@@ -822,6 +882,7 @@
   "id": "writings-chrysostom",
   "kind": "writings",
   "version": "12731ee9a127",
+  "sha256": "76de4f9d8b7346b58a21fb72ff84ab98246bc337aa90d2bee9734900a1711c8a",
   "size": 1773295,
   "files": [
    "chrysostom-catechumens.json",
@@ -846,6 +907,7 @@
   "id": "writings-ephrem",
   "kind": "writings",
   "version": "8ef693389e7a",
+  "sha256": "3d031d768b9d13b429380905a0c340e70ff2d4423ef044c80f14c6d748abd955",
   "size": 581804,
   "files": [
    "ephrem-epiphany.json",
@@ -859,6 +921,7 @@
   "id": "writings-macarius",
   "kind": "writings",
   "version": "6bb64662ba8d",
+  "sha256": "1962a555dc1dc46373770ff191ab98d1a9abbd77f191c89ab7db6026f7124d22",
   "size": 529392,
   "files": [
    "macarius-homilies.json"
@@ -868,6 +931,7 @@
   "id": "writings-john-damascus",
   "kind": "writings",
   "version": "d702de21439d",
+  "sha256": "05a7c12c98275533b51482fbf7bfb04e37f5714fe0c0d1c274f510f241cc4a05",
   "size": 667383,
   "files": [
    "john-damascus-exact-exposition.json",
@@ -878,6 +942,7 @@
   "id": "writings-philaret-catechism",
   "kind": "writings",
   "version": "997f647f405d",
+  "sha256": "819fcf11059eb4db34fc168ac20aa169f4b06dc3f241fe8f2139de6c4a796980",
   "size": 203561,
   "files": [
    "philaret-catechism.json"
@@ -887,6 +952,7 @@
   "id": "writings-kronstadt",
   "kind": "writings",
   "version": "635830872eef",
+  "sha256": "d52b038084855b55edc318701d5c05f67206a752d44fa4254747f0197c775119",
   "size": 1397939,
   "files": [
    "kronstadt-life-in-christ.json"
@@ -896,6 +962,7 @@
   "id": "writings-el-gregory-theologian",
   "kind": "writings",
   "version": "21213d862e98",
+  "sha256": "6be949e5e21d1213b76fcb9ec2b4712fae809b9d66cb902e138116d16178759f",
   "size": 2678602,
   "files": [
    "el-gregory-orations.json"
@@ -905,6 +972,7 @@
   "id": "writings-el-basil",
   "kind": "writings",
   "version": "8f9806b5fef3",
+  "sha256": "7509b7a1cb2d33728c6932ce4d48f89becacec0098284eae23b9ad8fe2bf6e50",
   "size": 189667,
   "files": [
    "el-basil-attend.json",
@@ -917,6 +985,7 @@
   "id": "writings-el-athanasius",
   "kind": "writings",
   "version": "9b8b07ff982e",
+  "sha256": "f3690627a482cc90c42a6ac96ab888a80d7f9c530d78514305dea2583a80512d",
   "size": 229014,
   "files": [
    "el-athanasius-antony.json"
@@ -926,6 +995,7 @@
   "id": "writings-el-climacus",
   "kind": "writings",
   "version": "b6288240526a",
+  "sha256": "38e92deaa53ccd4f73920219b02d26fe027f23ed27063ebcbb07be2d86ea624c",
   "size": 731190,
   "files": [
    "el-climacus-ladder.json"
@@ -935,6 +1005,7 @@
   "id": "writings-el-akathist",
   "kind": "writings",
   "version": "0b68c7e23843",
+  "sha256": "0665ee19ae16489ee3bb4cdc79c1029f911fbf0bf9cba211c1e700a3727bb27d",
   "size": 21474,
   "files": [
    "el-akathist.json"
@@ -944,6 +1015,7 @@
   "id": "writings-ru-theophan",
   "kind": "writings",
   "version": "477739c9384f",
+  "sha256": "42919daf380730c6290d71b2af0e3edf111067e69994cb958b81062d61826017",
   "size": 749896,
   "files": [
    "ru-theophan-baptism.json",
@@ -957,6 +1029,7 @@
   "id": "writings-ru-philaret",
   "kind": "writings",
   "version": "36e635579f1e",
+  "sha256": "4a969e5582f9d5b779dc7c21188609f5597037e6be98377c8560017a328e03d2",
   "size": 79470,
   "files": [
    "ru-philaret-septuagint.json"
@@ -966,6 +1039,7 @@
   "id": "writings-ru-kronstadt",
   "kind": "writings",
   "version": "d85430fce15a",
+  "sha256": "1ded56aea5a8b82fb24f06f2f9fa20e358d6edebcb10d07281183d97bb47f7c3",
   "size": 143274,
   "files": [
    "ru-kronstadt-tolstoy.json"
