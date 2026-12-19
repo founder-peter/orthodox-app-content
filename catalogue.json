@@ -1044,5 +1044,25 @@
   "files": [
    "ru-kronstadt-tolstoy.json"
   ]
+ },
+ {
+  "id": "writings-ru-pilgrim",
+  "kind": "writings",
+  "version": "7d4f8404fee8",
+  "sha256": "0dfd102ab5a20d7f8684820d4914cc4e696828d8067958032a69e9656fe38f5a",
+  "size": 718223,
+  "files": [
+   "ru-pilgrim.json"
+  ]
+ },
+ {
+  "id": "writings-ru-gogol",
+  "kind": "writings",
+  "version": "b8a3b08226ff",
+  "sha256": "15dedb41a1376a3fe7a4050a36bfe1121e171c02e45df79d4c28c02a9c98298c",
+  "size": 186526,
+  "files": [
+   "ru-gogol-liturgy.json"
+  ]
  }
 ]
