@@ -696,6 +696,16 @@
   ]
  },
  {
+  "id": "service-holy-week",
+  "kind": "service",
+  "version": "4f401ef4e815",
+  "sha256": "b65f412bbee3e72ff98b0207b94cd7047880f9bffd2af0d0fa46d31b5c71aff0",
+  "size": 70595,
+  "files": [
+   "lamentations-london-1915.json"
+  ]
+ },
+ {
   "id": "service-needs",
   "kind": "service",
   "version": "1e6971c21ac6",
